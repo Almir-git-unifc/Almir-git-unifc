@@ -99,6 +99,7 @@ I studies Software Engineering, Full Stack Development & SFPC Scrum Foundation.
 [![CertiProf ISO 27001](https://img.shields.io/static/v1?label=Certif&message=BI-Foundation&color=4AB197)](./zzzCertifprof_BI-FPC.png)
 [![CertiProf-27001](https://img.shields.io/static/v1?label=Certif&message=ISO-27001&color=4AB197)](./zzzCertprof_ISO_27001F.png)
 [![CertiProf-smpc](https://img.shields.io/static/v1?label=Certif&message=Scrum-Master&color=4AB197)](./zzzcertiprof_scrum-master.png)
+[![CertiProf-smpc](https://img.shields.io/static/v1?label=Certif&message=Scrum-Master&color=4AB197)](./zzzCertiprof_Scrum-Master.png)
 
 </details>
 
