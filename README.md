@@ -73,18 +73,14 @@ Para conseguir o shields.io CSS3 com icone escudo e o Java com icone xícara fiz
 4 - No site https://www.magicpattern.design/tools/svg-to-base64  converti o svg para base 64
 5 - Colei o base 64 gerado pelo site acima, depois de logo=
 6 - O baSe 64 deve começar obrigatoriamente com data:image/svg+xml;base64,
+![visualStudio](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 -->
 
 
 <details>
 <summary>More Skills</summary>
 <br>
-![visualStudio](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![netbeans](https://img.shields.io/badge/apache%20netbeans-1B6AC6?style=for-the-badge&logo=apache%20netbeans%20IDE&logoColor=white)
-![eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
-![ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
-![mariadb](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+<!-- icones shelds.io -->
 
 <br>
 
