@@ -89,7 +89,7 @@ Para conseguir o shields.io CSS3 com icone escudo e o Java com icone xícara fiz
 ![mariadb](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
   -->
 
-![vscode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge)
+![vscode](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwcHgiIGhlaWdodD0iODAwcHgiIHZpZXdCb3g9IjAgMCAzMiAzMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+ZmlsZV90eXBlX3ZzY29kZTI8L3RpdGxlPjxwYXRoIGQ9Ik0xMS43MiwxOC42ODUsNC44MzcsMjMuODY5LDIsMjIuOTIyLDksMTYsMiw5LjA3Nyw0LjgzNyw4LjEzbDYuODgzLDUuMTg0LDExLjQzMy0xMS4zTDMwLDQuOTIyVjI3LjA3N2wtNi44NDcsMi45MDlaTTE1LjI4NywxNmw3Ljg2NSw1LjkyM1YxMC4wNzZaIiBzdHlsZT0iZmlsbDojZmZmZmZmIi8+PC9zdmc+)
 ![bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![netbeans](https://img.shields.io/badge/apache%20netbeans-1B6AC6?style=for-the-badge&logo=apache%20netbeans%20IDE&logoColor=white)
 ![eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
