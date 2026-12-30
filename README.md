@@ -88,7 +88,7 @@ Para conseguir o shields.io CSS3 com icone escudo e o Java com icone xícara fiz
 ![ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
 ![mariadb](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
   -->
-<br>
+
 
 ![bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![netbeans](https://img.shields.io/badge/apache%20netbeans-1B6AC6?style=for-the-badge&logo=apache%20netbeans%20IDE&logoColor=white)
@@ -104,12 +104,15 @@ Para conseguir o shields.io CSS3 com icone escudo e o Java com icone xícara fiz
 ![sublime](https://img.shields.io/badge/Tools-sublime_text-informational?style=flat&logo=sublimetext&logoColor=c0a47c&color=4AB197)
 ![Jenkins](https://img.shields.io/badge/Tools-Jenkins-informational?style=flat&logo=jenkins&logoColor=white&color=4AB197)
 ![SonarQube](https://img.shields.io/badge/Tools-SonarQube-informational?style=flat&logo=SonarQube&logoColor=white&color=4AB197)
+<br>
 
 
 <!-- 
 ![CertiProf-Scrum](https://img.shields.io/static/v1?label=CertiProf&message=Scrum&color=4AB197)
 ![CertiProf-BI](https://img.shields.io/static/v1?label=CertiProf&message=BI-Foundation&color=4AB197)
 -->
+<br>
+
 [![CertiProf ISO 27001](https://img.shields.io/static/v1?label=Certif&message=BI-Foundation&color=4AB197)](./zzzCertifprof_BI-FPC.png)
 [![CertiProf-27001](https://img.shields.io/static/v1?label=Certif&message=ISO-27001&color=4AB197)](./zzzCertprof_ISO_27001F.png)
 [![CertiProf-smpc](https://img.shields.io/static/v1?label=Certif&message=Scrum-Master&color=4AB197)](./zzzCertiprof_Scrum-Master.png)
