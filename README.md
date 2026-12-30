@@ -59,7 +59,7 @@ I studies Software Engineering, Full Stack Development & SFPC Scrum Foundation.
 
 ![javascript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![html5](https://img.shields.io/badge/HTML-007ACC?style=for-the-badge&logo=html5&logoColor=white)
-![css3](https://img.shields.io/badge/CSS-4b50a1?&style=for-the-badge&logo=css3&logoColor=white)
+![css](https://img.shields.io/badge/CSS-4b50a1?&style=for-the-badge&logo=css&logoColor=white)
 ![react](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white)
 ![java](https://img.shields.io/badge/Java-FA7343?style=for-the-badge&logo=java&logoColor=white)
