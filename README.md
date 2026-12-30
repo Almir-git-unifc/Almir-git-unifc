@@ -1,5 +1,5 @@
 ### Hello, I'm Almir! 👋
-I studies Software Engineering, Full Stack Development & SFPC Scrum Foundation.
+I studies Software Engineering, Full Stack Development & SMPC (Scrum Master) & BIFPC (Business Intelligence) & I27001F (ISO 27001)
 
 <br>
 
